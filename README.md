@@ -411,7 +411,7 @@ The 32 reports in which memory alone is varied with people, grouped by the contr
 
 ## Data
 
-`data/reports.csv` holds one row per report with its relationship, evidence layer, agent, technology and 4R codes. Evidence layers: *fully isolating* (memory alone is varied with people), *partly isolating*, *supporting* (people are studied and memory cannot be separated) and *system-only* (no people).
+`data/reports.csv` holds one row per report with its relationship, evidence layer, agent, technology, memory mechanism and 4R codes. Deletion is split by who initiates it: by rule (Revise) or by a person or provider (Regulate). Evidence layers: *fully isolating* (memory alone is varied with people), *partly isolating*, *supporting* (people are studied and memory cannot be separated) and *system-only* (no people).
 
 ## Contributing
 
